@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicios Flexbox</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!--EJERCICIO 1  DE BARRA DE NAVEGACIÓN -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="LOGO_sinfondo.png" alt="Consultoría Financiera Contable" />
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Galería</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- EJERCICIO 2 GALERÍA DE TARJETAS -->
+  <section class="galeria">
+    <div class="tarjeta">
+      <h3>Tarjeta 1</h3>
+      <p>Esta es la descripcion de la tarjeta número uno.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 2</h3>
+      <p>Esta es la descripcion de la tarjeta número dos.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 3</h3>
+      <p>Esta es la descripcion de la tarjeta número tres.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 4</h3>
+      <p>Esta es la descripcion de la tarjeta número cuatro.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 5</h3>
+      <p>Esta es la descripcion de la tarjeta número cinco.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 6</h3>
+      <p>Esta es la descripcion de la tarjeta número seis.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 7</h3>
+      <p>Esta es la descripcion de la tarjeta número siete.</p>
+      <button>Ver más</button>
+    </div>
+    <div class="tarjeta">
+      <h3>Tarjeta 8</h3>
+      <p>Esta es la descripcion de la tarjeta número ocho.</p>
+      <button>Ver más</button>
+    </div>
+  </section>
+
+  <!-- EJERCICIO 3 SECCIÓN PRINCIPAL HORIZONTAL -->
+  <section class="seccion-principal">
+    <div class="seccion-texto">
+      <h1>Seccion Principal(HORIZONTAL)</h1>
+      <p>Esta es una sección principal diseñada con Flexbox. El contenido está distribuido en dos columnas: texto a la izquierda e imagen a la derecha, creando un diseño limpio y equilibrado.</p>
+      <button>Comenzar ahora</button>
+    </div>
+    <div class="seccion-imagen">
+      <img src="gato.jpg" alt="Gato" />
+    </div>
+  </section>
+
+  <!-- diseño vertical -->
+  <section class="seccion-principal seccion-vertical">
+    <div class="seccion-texto">
+      <h1>Diseño Vertical</h1>
+      <p>Usando <strong>flex-direction: column</strong>, los bloques se apilan uno encima del otro en lugar de estar lado a lado. Esto es útil en pantallas pequeñas (móviles), en secciones como "Acerca de" donde la imagen va arriba y el texto abajo, o cuando el contenido es muy largo y necesita espacio completo de ancho.</p>
+      <button>Más información</button>
+    </div>
+    <div class="seccion-imagen">
+      <img src="perro.jpg" alt="Perro" />
+    </div>
+  </section>
+
+</body>
+</html>
